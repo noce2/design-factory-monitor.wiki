@@ -1,1 +1,2 @@
-This page contains wireframes of the landing page
+This page contains wireframes of the application
+
